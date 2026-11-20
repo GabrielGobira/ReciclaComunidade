@@ -1,0 +1,28 @@
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Backend
+target/
+*.class
+
+# Banco SQLite e arquivos auxiliares
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Configurações locais
+.vscode/
+.idea/
+
+# Temporários
+*.log
+.DS_Store
+Thumbs.db

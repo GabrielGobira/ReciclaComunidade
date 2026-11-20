@@ -1,0 +1,10 @@
+{
+  "description": "Conecta moradores e coletores para solicitar, aceitar e acompanhar coletas de recicláveis, facilitando a reciclagem comunitária e promovendo comunidades sustentáveis.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
